@@ -1,0 +1,6 @@
+.gregale/
+.env
+.env.*
+*.log
+node_modules/
+.venv/
